@@ -1,0 +1,1 @@
+EP-2 | TOP GITOPS TOOLS | ARCHITECTURE OF ARGO CD | GITOPS | [#devops](https://www.youtube.com/hashtag/devops) [#gitops](https://www.youtube.com/hashtag/gitops) abhishek veeramalla channel - https://www.youtube.com/watch?v=lR120HCErLI
